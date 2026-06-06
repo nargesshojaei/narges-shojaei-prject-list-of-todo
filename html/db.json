@@ -1,0 +1,33 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Learning REST APIs",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600",
+      "description": "REST APIs allow communication between frontend and backend...\n\nFrontend applications commonly use fetch or axios...\n\nJSON Server is a good way to simulate backend APIs...",
+      "date": "May 2026"
+    },
+    {
+      "id": "2",
+      "title": "Frontend Project Ideas",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600",
+      "description": "Here are some cool frontend projects students can build...\n\nFrom Todo apps to full blog platforms...\n\nPractice with real APIs to sharpen your skills...",
+      "date": "May 2026"
+    },
+    {
+      "title": "narges",
+      "image": "https://s3.thr1.sotoon.ir/media-fast-1/server_files/8e4fb4f1-33c3-48e9-a60e-133005f9a0ed.png",
+      "description": "this is beuty landscape",
+      "date": "June 2026",
+      "id": "P-gcD_2rvJY"
+    },
+    {
+      "title": "narges125",
+      "image": "https://s3.thr1.sotoon.ir/media-fast-1/server_files/8e4fb4f1-33c3-48e9-a60e-133005f9a0ed.png",
+      "description": "this is beuty landscape",
+      "date": "June 2026",
+      "id": "gGBg9ts4nG0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

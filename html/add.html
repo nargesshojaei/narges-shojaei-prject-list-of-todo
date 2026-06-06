@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add New Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+  <div class="app">
+    <div class="form-card">
+      <h2 class="form-title" id="formTitle">Add New Blog</h2>
+
+      <div class="form-group">
+        <label class="form-label">Blog Title</label>
+        <input type="text" id="titleInput" class="form-input" placeholder="Enter title" />
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Image URL</label>
+        <input type="text" id="imageInput" class="form-input" placeholder="Enter image url" />
+      </div>
+
+      <div class="form-group">
+        <label class="form-label">Description</label>
+        <textarea id="descInput" class="form-textarea" placeholder="Enter description..."></textarea>
+      </div>
+
+      <button class="btn-save" id="saveBtn" onclick="handleSave()">Save Blog</button>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/add.js"></script>
+</body>
+</html>
